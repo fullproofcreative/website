@@ -3,8 +3,7 @@ import './pages.css'
 import './contrast.css'
 
 const services = [
-  ['▯', 'Liquor Store', 'Websites', 'Modern, mobile-first websites built around your store, your inventory, and the way customers actually shop.'],
-  ['◉', 'POS', 'Systems', 'Connect the customer experience to your point-of-sale system so your website and store work together.'],
+  ['▯', 'Websites / POS', 'Systems', 'Modern, mobile-first websites connected to your point-of-sale system so your store and customer experience work together.'],
   ['▥', 'Marketing', '& Growth', 'Turn product releases, promotions, and local moments into campaigns that bring people through the door.'],
   ['▱', 'Customer', 'Analytics', 'Use customer and sales insights to understand what is working and make smarter marketing decisions.'],
   ['◌', 'Social', 'Media', 'Build a recognizable local presence with consistent content, community engagement, and campaigns people want to share.'],
