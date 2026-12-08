@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" role="img" aria-labelledby="title">
+  <title id="title">FP mark</title>
+  <rect width="300" height="240" fill="none"/>
+  <g fill="#111212" font-family="Georgia, Times New Roman, serif" font-weight="700">
+    <text x="20" y="174" font-size="180" letter-spacing="-34">FP</text>
+  </g>
+</svg>
